@@ -118,7 +118,8 @@ shorter final time (9.14 s no elevation, 7.64 s elev 30, 7.12 s elev 100, 6.45 s
 ## How to reproduce
 
 ```
-cd /data/ecervera/OSRR/IROS/2019/repos/caslabuiowa__BeBOT
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/caslabuiowa__BeBOT.git
+cd caslabuiowa__BeBOT
 docker build --progress=plain -t osrr/caslabuiowa__bebot:demo .
 docker run --rm --name osrr_bebot -u $(id -u):$(id -g) -v $PWD/bebot_out:/out osrr/caslabuiowa__bebot:demo
 # subsets: -e DEMO_EXAMPLES="Dubins" -e DEMO_RUN_SCRIPTS=0
