@@ -61,3 +61,10 @@ docker run --rm --name osrr_bebot -u $(id -u):$(id -g) -v $PWD/bebot_out:/out os
 ```
 Env: `DEMO_EXAMPLES="Dubins Cluttered ATC"`, `DEMO_RUN_SCRIPTS=0|1`, `DEMO_SCRIPTS="..."`,
 `DEMO_SCRIPT_TIMEOUT=600`. CPU only; ~30 s total.
+
+<!-- osrr-prebuilt-image -->
+- Prebuilt image (instead of building): the fork's GitHub Actions workflow (`.github/workflows/osrr-docker.yml`)
+  builds this Dockerfile on every push to `osrr-replication` and publishes it as a public package (linux/amd64):
+  `docker pull ghcr.io/opensourceroboticsrepos/caslabuiowa__bebot:demo`
+  `docker tag ghcr.io/opensourceroboticsrepos/caslabuiowa__bebot:demo osrr/caslabuiowa__bebot:demo`
+  then use the same `docker run` command as above. The demo itself still runs locally (data/GPU as noted above).
