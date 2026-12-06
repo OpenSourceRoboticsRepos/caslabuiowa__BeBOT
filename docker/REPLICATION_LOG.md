@@ -4,13 +4,13 @@ year: 2019
 repo: caslabuiowa__BeBOT
 url: https://github.com/caslabuiowa/BeBOT
 commit: 374b648
-paper: BeBOT: Bernstein Polynomial Toolkit for Trajectory Generation
+paper: "BeBOT: Bernstein Polynomial Toolkit for Trajectory Generation"
 languages: Python (C openGJK extension, MATLAB example of openGJK only)
 ros: none
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, .dockerignore, docker/run_demo.sh, docker/demo_eval.py, docker/test_bebot.py, docker/setup_opengjk.py, docker/headless/sitecustomize.py
 base_image: python:3.9-slim-bookworm
-gpu_required: no
+gpu_required: "no"
 data: bundled (example parameters, HawksLogo CSV)
 demo: pytest on bundled Tests scripts + Bernstein property checks; SLSQP solves of Dubins time-optimal (4 degree elevations), 3-vehicle cluttered environment, 4-flight air traffic control with cost/solve time/constraint checks on dense samples; unmodified Examples scripts run headless saving figures
 run_command: docker build --progress=plain -t osrr/caslabuiowa__bebot:demo . && docker run --rm --name osrr_bebot -u $(id -u):$(id -g) -v $PWD/bebot_out:/out osrr/caslabuiowa__bebot:demo
@@ -20,7 +20,7 @@ fixes: pinned Python 3.9 + numpy/scipy/numba/matplotlib/cartopy of the 2020-22 e
 image_size: 1.02 GB
 build_minutes: 2
 work_minutes: 30
-date: 2026-12-05
+date: "2026-12-05"
 ---
 
 ## Summary
